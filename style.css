@@ -6,6 +6,15 @@ body {
     height: 50vh;
 }
 
+.btn-class {
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    align-items: center;
+}
+
 h1 {
     color: rgb(135, 34, 63);
     font-size: 40px;
